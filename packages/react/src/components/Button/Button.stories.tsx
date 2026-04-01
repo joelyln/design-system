@@ -14,13 +14,16 @@ const meta = {
         component: `
 Le composant \`Button\` est le composant d'action principal du Design System.
 
-Il existe en deux niveaux hiérarchiques (**Primary** et **Secondary**) et en quatre tailles (**XS**, **S**, **M**, **L**).
+Il existe en trois niveaux hiérarchiques (**Primary**, **Secondary** et **Tertiary**) et en quatre tailles (**XS**, **S**, **M**, **L**).
 
 ### Quand utiliser Primary ?
 Action principale d'une page ou d'un bloc — une seule action Primary par vue.
 
 ### Quand utiliser Secondary ?
 Actions secondaires, alternatives, ou actions en parallèle d'un Primary.
+
+### Quand utiliser Tertiary ?
+Actions peu prioritaires, contextuelles ou de type "lien d'action" dans une vue.
 
 ### Accessibilité
 - Navigation clavier complète (Tab + Entrée/Espace)
@@ -39,7 +42,7 @@ Actions secondaires, alternatives, ou actions en parallèle d'un Primary.
     level: {
       description: 'Hiérarchie visuelle du bouton',
       control: 'radio',
-      options: ['primary', 'secondary'],
+      options: ['primary', 'secondary', 'tertiary'],
     },
     size: {
       description: 'Taille du bouton',
@@ -89,6 +92,15 @@ export const SecondaryDefault: Story = {
   args: {
     level: 'secondary',
     children: 'Annuler',
+  },
+};
+
+/** État par défaut du bouton Tertiary. */
+export const TertiaryDefault: Story = {
+  name: 'Tertiary — Default',
+  args: {
+    level: 'tertiary',
+    children: 'En savoir plus',
   },
 };
 
@@ -181,7 +193,7 @@ export const TaillesSecondary: Story = {
 
 // ─── Niveaux côte à côte ──────────────────────────────────────────────────────
 
-/** Comparaison Primary / Secondary en taille M. */
+/** Comparaison Primary / Secondary / Tertiary en taille M. */
 export const Niveaux: Story = {
   name: 'Niveaux — Comparaison',
   parameters: {
@@ -199,6 +211,9 @@ export const Niveaux: Story = {
       </Button>
       <Button level="secondary" size="m">
         Annuler
+      </Button>
+      <Button level="tertiary" size="m">
+        En savoir plus
       </Button>
     </div>
   ),
