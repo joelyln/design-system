@@ -14,9 +14,9 @@ const meta = {
   argTypes: {
     level: {
       control: 'select',
-      options: ['primary', 'secondary'],
+      options: ['primary', 'secondary', 'tertiary'],
       description:
-        "Niveau visuel du bouton. `primary` pour l'action principale de la page, `secondary` pour les actions alternatives.",
+        "Niveau visuel du bouton. `primary` pour l'action principale, `secondary` pour les actions alternatives, `tertiary` pour les actions contextuelles.",
       table: {
         defaultValue: { summary: 'primary' },
         type: { summary: 'ButtonLevel' },
