@@ -102,15 +102,15 @@
 }
 /* ─── Level Primary ──────────────────────────────────────────────────────────── */
 .level-primary {
-  background-color: var(--background-accent-default); /* noir  */
-  color: var(--text-accent-on-default); /* blanc */
+  background-color: var(--background-status-success-default);
+  color: var(--text-neutral-inverse);
   border-radius: var(--radius-01); /* 4px   */
 }
 .level-primary:hover:not(:disabled):not([aria-disabled='true']) {
-  background-color: var(--background-accent-hover);
+  background-color: var(--background-status-success-hover);
 }
 .level-primary:active:not(:disabled):not([aria-disabled='true']) {
-  background-color: var(--background-accent-active);
+  background-color: var(--background-status-success-active);
 }
 .level-primary:disabled {
   background-color: var(--background-disabled);
