@@ -118,21 +118,40 @@
 }
 /* ─── Level Secondary ────────────────────────────────────────────────────────── */
 .level-secondary {
-  background-color: var(--background-accent-inverse-default); /* #e7e7e7 */
-  color: var(--text-accent-default); /* noir    */
-  border: var(--border-width-03) solid var(--border-accent-default);
+  background-color: var(--background-neutral-default);
+  color: var(--text-neutral-default);
+  border: var(--border-width-03) solid var(--border-neutral-default);
   border-radius: var(--radius-01); /* 4px     */
 }
 .level-secondary:hover:not(:disabled):not([aria-disabled='true']) {
-  background-color: var(--background-accent-default);
-  color: var(--text-accent-on-default);
+  background-color: var(--background-neutral-alt);
+  border-color: var(--border-neutral-alt);
 }
 .level-secondary:active:not(:disabled):not([aria-disabled='true']) {
-  background-color: var(--background-accent-active);
-  color: var(--text-accent-on-default);
+  background-color: var(--background-neutral-raised);
+  border-color: var(--border-neutral-raised);
 }
 .level-secondary:disabled {
   background-color: var(--background-disabled);
   border-color: var(--border-disabled);
+  color: var(--text-disabled);
+}
+
+/* ─── Level Tertiary ─────────────────────────────────────────────────────────── */
+.level-tertiary {
+  background-color: transparent;
+  color: var(--text-neutral-default);
+  border-radius: var(--radius-01);
+}
+.level-tertiary:hover:not(:disabled):not([aria-disabled='true']) {
+  background-color: var(--background-neutral-alt);
+  color: var(--text-neutral-alt);
+}
+.level-tertiary:active:not(:disabled):not([aria-disabled='true']) {
+  background-color: var(--background-neutral-raised);
+  color: var(--text-neutral-alt);
+}
+.level-tertiary:disabled {
+  background-color: transparent;
   color: var(--text-disabled);
 }
