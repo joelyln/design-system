@@ -1,7 +1,7 @@
 import { forwardRef } from 'react';
 import styles from './Button.module.css';
 // ─── Types ───────────────────────────────────────────────────────────────────
-export type ButtonLevel = 'primary' | 'secondary';
+export type ButtonLevel = 'primary' | 'secondary' | 'tertiary';
 export type ButtonSize = 'xs' | 's' | 'm' | 'l';
 export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   /** Hiérarchie visuelle */
