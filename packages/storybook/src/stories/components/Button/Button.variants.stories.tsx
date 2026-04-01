@@ -31,6 +31,15 @@ export const Secondary: Story = {
   },
 };
 
+export const Tertiary: Story = {
+  name: 'Tertiary',
+  args: {
+    level: 'tertiary',
+    size: 'm',
+    children: 'Action tertiaire',
+  },
+};
+
 export const Overview: Story = {
   name: "Vue d'ensemble",
   render: () => (
@@ -40,6 +49,9 @@ export const Overview: Story = {
       </Button>
       <Button level="secondary" size="m">
         Secondary
+      </Button>
+      <Button level="tertiary" size="m">
+        Tertiary
       </Button>
     </div>
   ),
