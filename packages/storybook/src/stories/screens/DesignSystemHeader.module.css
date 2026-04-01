@@ -1,0 +1,113 @@
+.page {
+  padding: var(--spacing-09);
+  background-color: var(--background-neutral-default);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.card {
+  background-color: var(--background-status-success-inverse-default);
+  padding: var(--spacing-11);
+  border-radius: var(--radius-07);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-13);
+  overflow: hidden;
+}
+
+.header {
+  width: 100%;
+}
+
+.logoAndSection {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-06);
+}
+
+.brand {
+  font-family: var(--font-family-tagline);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-20);
+  color: var(--text-neutral-default);
+  white-space: nowrap;
+}
+
+.section {
+  font-family: var(--font-family-text);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-20);
+  color: var(--text-neutral-default);
+  white-space: nowrap;
+}
+
+.headingRow {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  width: 100%;
+  flex-wrap: wrap;
+  gap: var(--spacing-08);
+}
+
+.title {
+  font-family: var(--font-family-tagline);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-72);
+  color: var(--text-neutral-default);
+  line-height: 1;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-13);
+  flex-wrap: wrap;
+  row-gap: var(--spacing-06);
+}
+
+.lastUpdate {
+  font-family: var(--font-family-text);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-20);
+  color: var(--text-neutral-default);
+  white-space: nowrap;
+}
+
+.statusGroup {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-05);
+}
+
+.statusLabel {
+  font-family: var(--font-family-text);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-20);
+  color: var(--text-neutral-default);
+  white-space: nowrap;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-04);
+  background-color: var(--background-status-success-default);
+  padding: var(--spacing-04) var(--spacing-09);
+  border-radius: var(--radius-08);
+}
+
+.statusIcon {
+  color: var(--text-neutral-inverse);
+  flex-shrink: 0;
+}
+
+.statusText {
+  font-family: var(--font-family-text);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-20);
+  color: var(--text-neutral-inverse);
+  white-space: nowrap;
+}
