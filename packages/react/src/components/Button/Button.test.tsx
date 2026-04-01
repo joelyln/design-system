@@ -28,12 +28,12 @@ describe('Button — rendu', () => {
 
   it('applique level et size personnalisés', () => {
     render(
-      <Button level="secondary" size="s">
+      <Button level="tertiary" size="s">
         Label
       </Button>
     );
     const btn = screen.getByRole('button');
-    expect(btn).toHaveAttribute('data-level', 'secondary');
+    expect(btn).toHaveAttribute('data-level', 'tertiary');
     expect(btn).toHaveAttribute('data-size', 's');
   });
 
@@ -161,6 +161,12 @@ describe('Button — accessibilité (axe)', () => {
 
   it('secondary default — aucune violation axe', async () => {
     const { container } = render(<Button level="secondary">Label</Button>);
+    const results = await axe(container);
+    expect(results).toHaveNoViolations();
+  });
+
+  it('tertiary default — aucune violation axe', async () => {
+    const { container } = render(<Button level="tertiary">Label</Button>);
     const results = await axe(container);
     expect(results).toHaveNoViolations();
   });
